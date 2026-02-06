@@ -544,6 +544,7 @@ The following theoretical results are proved in Section V of the paper:
 | 4 | ABS Convergence: *O*(1/√*T*) + *O*(τ²σ²/*T*) + *O*(*f*Δ²/*nT*) | R3, R4 |
 | 5 | Compression: adds *O*((1−*k*/*d*)*G*²/*T*), dominated by optimization | R3 |
 
+
 ---
 
 ## License
